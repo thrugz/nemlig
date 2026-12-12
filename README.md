@@ -1,5 +1,8 @@
 # nemlig
 
+> [!NOTE]
+> **Looking for an MCP server for Nemlig.com?** This standalone Python client is kept for reference and receives only occasional updates. Nemlig.com is built into **[DK-MCP](https://dkmcp.dk)** ([`thrugz/dk-mcp`](https://github.com/thrugz/dk-mcp)) alongside 22 other Danish services (REMA 1000, Tilbudsaviser, Aula, Holdsport, DBA, Bank, Elpriser & more).
+
 A small Python client for [nemlig.com](https://www.nemlig.com), the Danish online grocery store: search products and manage your basket.
 
 nemlig.com has no public, documented API. This uses the same web API the website does, with your own customer login. Nothing here places an order: checkout stays with you, on the website or in the app.
