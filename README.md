@@ -1,7 +1,7 @@
 # nemlig
 
 > [!NOTE]
-> **Looking for an MCP server for Nemlig.com?** This standalone Python client is kept for reference and receives only occasional updates. Nemlig.com is built into **[DK-MCP](https://dkmcp.dk)** ([`thrugz/dk-mcp`](https://github.com/thrugz/dk-mcp)) alongside 22 other Danish services (REMA 1000, Tilbudsaviser, Aula, Holdsport, DBA, Bank, Elpriser & more).
+> **Looking for an MCP server for Nemlig.com?** This standalone Python client is kept for reference and receives only occasional updates. Nemlig.com is built into **[DK-MCP](https://dkmcp.dk)** ([`thrugz/dk-mcp`](https://github.com/thrugz/dk-mcp)) alongside 33+ Danish services (REMA 1000, Tilbudsaviser, Aula, Holdsport, DBA, Bank, Elpriser & more).
 
 A small Python client for [nemlig.com](https://www.nemlig.com), the Danish online grocery store: search products and manage your basket.
 
